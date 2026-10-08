@@ -33,10 +33,17 @@ The first chunk is unnumbered, followed by numbered chunks starting at `1`.
 ## Usage
 
 1. Download the IDM chunks completely.
-2. Place `merge.bat` in the same folder as the chunks.
-3. Make sure the chunks follow the expected naming pattern.
-4. Double-click `merge.bat`.
-5. Wait for the merge to finish.
+2. Navigate to the IDM temporary download directory:
+
+```text
+C:\Users\User\AppData\Roaming\IDM\DwnlData
+```
+
+3. Tunnel into the relevant temporary folder containing the chunks.
+4. Place `merge.bat` in the same folder as the chunks.
+5. Make sure the chunks follow the expected naming pattern.
+6. Double-click `merge.bat`.
+7. Wait for the merge to finish.
 
 The resulting file will be:
 
@@ -104,7 +111,9 @@ means chunks `1` through `400`.
 ## Requirements
 
 * Windows
+
 * Internet Download Manager (IDM), if using it to create the chunks
+
 * No additional software required
 
 ## Disclaimer
