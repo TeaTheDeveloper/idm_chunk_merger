@@ -20,7 +20,7 @@ This script solves that by:
 The script expects chunks in this format:
 
 ```text
-vidsrc_buzz
+vidsrc_buzz (or IDM generate chunk file)
 vidsrc_buzz1
 vidsrc_buzz2
 vidsrc_buzz3
